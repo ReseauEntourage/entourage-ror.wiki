@@ -12,7 +12,7 @@ Une fois que la documentation est à jour, on peut générer sa représentation 
 La documentation est générée avec [Aglio](https://github.com/danielgtaylor/aglio)
 Pour générer la documentation :
 
-``` aglio -i entourage.apib -o public/developer.html --theme-full-width ```
+``` aglio -i apiary.apib -o public/developer.html --theme-full-width ```
 
 Un fichier HTML est créé dans ``` public/developer.html ```
 
