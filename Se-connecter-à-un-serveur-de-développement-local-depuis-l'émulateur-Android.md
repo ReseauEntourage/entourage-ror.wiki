@@ -1,4 +1,4 @@
-Le code de l’app Android est disponible ici :
+Le code de l’app Android est disponible ici :  
 https://github.com/ReseauEntourage/entourage-android
 
 Il faut modifier deux fichiers pour compiler l'app et la connecter au serveur local :
